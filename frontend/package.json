@@ -20,9 +20,9 @@
     "css-loader": "^7.1.5",
     "esbuild-loader": "^4.5.0",
     "style-loader": "^4.0.0",
-    "typescript": "^7.0.2",
-    "webpack": "^5.113.0",
+    "typescript": "^7.1.2",
+    "webpack": "^5.114.1",
     "webpack-cli": "^7.3.3",
-    "webpack-dev-server": "^6.2.1"
+    "webpack-dev-server": "^6.4.1"
   }
 }
